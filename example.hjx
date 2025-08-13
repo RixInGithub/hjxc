@@ -1,0 +1,20 @@
+/~ more advanced hijinx example ~/
+/~ i ditched the parentheses in blocks cuz why suffer when you put that suffering on ur coders ~/
+
+somefunc:
+	a>stdout;
+	[!]>z; /~ basic vars are just the 26 regular letters ~/
+	z>stdout;
+	0x0>z; /~ set z to char null like how it always was ~/
+
+main:
+	"  ">a; /~ some trick to make a buffer of two chars long ~/
+	stdin>a; /~ if a is a buffearino request length of a chars, else request one char to fill a either way ~/
+	a>b;
+	b[0]>a;
+	[$]>c;
+	a!c?somefunc; /~ smth ? block semicolon ~/
+	/~ a!c can be used standalone but we use it cuz it returns 1 if a != c and with ? following it checks if it returned 0 and if not jump to somefunc and then when somefunc ends it jumps back to where it left off ~/
+	b[1]>b>a; /~ var>var returns first var that was piped into var 2 so we pipe result of the pipe ~/
+	a!c?somefunc;
+	/~ imagine doing smth like 0x1>z?loopearino ~/
